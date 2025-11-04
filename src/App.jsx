@@ -4,7 +4,6 @@ import EliteHeader from "./Components/EliteHeader";
 import FileUpload from "./Components/FileUpload";
 import EnhancementViewer from "./Components/EnhancementViewer";
 import DownloadButton from "./Components/DownloadButton";
- feature-new-logo
 
 import Footer from "./Components/Footer";
 import Privacy from "./pages/Privacy";

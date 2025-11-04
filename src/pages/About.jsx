@@ -129,7 +129,7 @@ export default function About() {
       {/* Learn More Section */}
       <section className="text-center">
         <a
-          href="#"
+          href="https://en.wikipedia.org/wiki/Applicant_tracking_system"
           className="inline-block mt-4 px-5 py-2 rounded-lg bg-blue-600 text-white hover:bg-blue-700 transition-colors"
         >
           Learn More
